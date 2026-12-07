@@ -337,3 +337,11 @@ MyDock is an attempt to reduce that friction by:
 - improved CLI ergonomics  
 - project scaffolding/templates  
 - optional service discovery improvements
+
+### Experimental Kubernetes builds
+
+An opt-in `mydock kube-build` command renders individual base-image build Jobs
+for a Kubernetes cluster with a dedicated remote BuildKit service. Existing
+Docker/Compose workflows are unchanged. See
+[experimental Kubernetes builds](docs/kubernetes-builds.md) for prerequisites,
+version selection, safe submission and cleanup.

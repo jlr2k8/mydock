@@ -4,3 +4,5 @@
 **templates_c
 /projects/custom/*
 /var/*
+__pycache__/
+*.py[cod]

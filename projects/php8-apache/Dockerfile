@@ -1,4 +1,5 @@
-FROM joshlrogers/apache
+ARG MYDOCK_BASE_IMAGE=joshlrogers/apache
+FROM ${MYDOCK_BASE_IMAGE}
 
 ARG PHP_VERSION
 ARG JPEG_VERSION='v9c'

@@ -1,4 +1,5 @@
-FROM joshlrogers/debian
+ARG MYDOCK_BASE_IMAGE=joshlrogers/debian
+FROM ${MYDOCK_BASE_IMAGE}
 
 ARG APACHE_VERSION
 ARG APR_VERSION='1.7.0'
